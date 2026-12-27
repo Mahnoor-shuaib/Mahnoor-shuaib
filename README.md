@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Mahnoor%20Shuaib&fontSize=48&fontColor=ffffff&animation=fadeIn" width="100%" alt="Mahnoor Shuaib"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=900&color=36BCF7&center=true&vCenter=true&width=600&lines=Deputy+Director+%40+Hult+Prize+MUET+SZAB;3rd+Year+Software+Engineering+Student;Technical+Lead+%40+OpenHack'26" alt="Deputy Director, Hult Prize MUET SZAB"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=900&color=36BCF7&center=true&vCenter=true&width=600&lines=Deputy+Director+%40+Ef+Hult+Prize+MUET+SZAB;3rd+Year+Software+Engineering+Student;Technical+Lead+%40+OpenHack'26" alt="Deputy Director,  Hult Prize MUET SZAB"/>
 
 </div>
 
@@ -40,9 +40,9 @@ Leading cybersecurity sessions and providing technical support
 
 | Project | What it does | Tech |
 |---|---|---|
-| ✍️ **Quill** | MCP-native blogging platform | MCP, Web Dashboard |
+| ✍️ **[Quill-Blogging ](https://github.com/Mahnoor-shuaib/quill-Blogging-platform)** | MCP-native blogging platform | MCP, Web Dashboard |
 | 📚 **[AI Study Companion](https://github.com/Mahnoor-shuaib/AI-Study_companion)** | Turns notes into study plans | Next.js, FastAPI, Qdrant, Groq |
-| 🧠 **Knowledge-Base MCP Server** | Semantic search over documents | FastMCP, FastAPI, Qdrant |
+| 🧠 **[Knowledge-Base MCP Server](https://github.com/Mahnoor-shuaib/pkb-mcp-server)** | Semantic search over documents | FastMCP, FastAPI, Qdrant |
 
 ## 🛠️ Tech Stack
 
